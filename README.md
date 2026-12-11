@@ -38,7 +38,7 @@ The hardware setup interfaces an ESP32 development board with a PMW3389 optical 
 
 ## Features
 
-* **Real-Time Trajectory Canvas:** Visualizes smooth movement paths and tracks absolute coordinates $(X, Y)$ on a 900x800 rendering window.
+* **Real-Time Trajectory Canvas:** Visualises smooth movement paths and tracks absolute coordinates $(X, Y)$ on a 900x800 rendering window.
 * **Sensor Quality Telemetry (SQUAL):** Live surface tracking quality metric with color-coded status badges, real-time sparkline history, and diagnostic feedback.
 * **Polar Heading & Compass Domain Conversion:** Automatically transforms Cartesian $(dx, dy)$ grid deltas into polar coordinates—computing precise heading angles ($\theta$) and cardinal directions (e.g., North, East, South-West) rendered live via a companion compass widget.
 * **Performance Metrics & Dynamics:** Tracks instantaneous speed (IPS), peak speed, accumulated distance in centimeters, and custom DPI configurations.
